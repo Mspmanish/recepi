@@ -1,0 +1,114 @@
+{
+  "users": [
+    {
+      "id": "5b65",
+      "uid": "xTFN7xrWVQYZYUmP4G1FXykRwNf1",
+      "email": "shivam@gmail.com",
+      "name": "shivam",
+      "avatarUrl": "",
+      "bio": "",
+      "createdAt": "2025-12-07T08:33:53.042Z",
+      "updatedAt": "2025-12-07T08:33:53.042Z"
+    },
+    {
+      "id": "74ca",
+      "uid": "zpXvTCejAqeya5rXw6qEkFf7si03",
+      "email": "shivampathakyt1@gmail.com",
+      "name": "Shivam Pathak",
+      "avatarUrl": "https://lh3.googleusercontent.com/a/ACg8ocJZozBpaJazyZTHb4RqImJnyCvdDCIEWgpShdbwC125iIVthw=s96-c",
+      "bio": "",
+      "createdAt": "2025-12-07T12:49:10.324Z",
+      "updatedAt": "2025-12-07T12:49:10.324Z"
+    },
+    {
+      "id": "5a49",
+      "uid": "WDQfvMkkrFejb6osJIitGYF6Qbt2",
+      "email": "shivampathakrlb@gmail.com",
+      "name": "Y222",
+      "avatarUrl": "https://lh3.googleusercontent.com/a/ACg8ocLwCfWy81uE5MigCzxG4NsIqG-dJFopORTg3r_JPPxEfV31pO9n=s96-c",
+      "bio": "",
+      "createdAt": "2025-12-07T15:10:28.237Z",
+      "updatedAt": "2025-12-07T15:38:33.488Z"
+    },
+    {
+      "id": "66c8",
+      "uid": "nokd2KgH9KN24MUqUs34aZTzMWW2",
+      "email": "shivampathak1601@gmail.com",
+      "name": "Shivam Pathak",
+      "avatarUrl": "https://lh3.googleusercontent.com/a/ACg8ocK9ToO9obcrI0bkxMVid2sruB1pPk8vSzc8GK4AfGLXUW1B5A=s96-c",
+      "bio": "",
+      "createdAt": "2025-12-07T15:38:52.199Z",
+      "updatedAt": "2025-12-07T15:38:52.199Z"
+    },
+    {
+      "id": "b408",
+      "uid": "zWNzpV2MXwVeEq8XH590Qz4ijaB3",
+      "email": "shivampathakyt@gmail.com",
+      "name": "Shivam Pathak",
+      "avatarUrl": "file:///storage/emulated/0/Android/data/com.test/files/Pictures/297180b2-95d9-4671-99de-5c6dc55a52a0.jpg",
+      "bio": "",
+      "createdAt": "2025-12-07T18:36:19.132Z",
+      "updatedAt": "2025-12-07T20:10:11.051Z"
+    },
+    {
+      "id": "893e",
+      "uid": "NRMipIGaF0aCcSvmJKp2iwcuFi63",
+      "email": "scientistshivampathak@gmail.com",
+      "name": "shivam pathak",
+      "avatarUrl": "https://lh3.googleusercontent.com/a/ACg8ocIetq2RmurmsWr_nSjGXnBIaUMY8rDNmqrSO89jPYuewzwQxKQ=s96-c",
+      "bio": "",
+      "createdAt": "2025-12-07T20:12:51.101Z",
+      "updatedAt": "2025-12-07T20:12:51.101Z"
+    }
+  ],
+  "posts": [
+    {
+      "id": "9bf0",
+      "uid": "zWNzpV2MXwVeEq8XH590Qz4ijaB3",
+      "authorName": "Shivam Pathak",
+      "title": "Hii how are you ",
+      "imageUrl": "file:///storage/emulated/0/Android/data/com.test/files/Pictures/b131e9c0-0e13-46b1-bfca-7f1b21d5e1ed.jpg",
+      "description": "I am very good \nMission impossible \nHow about you dear",
+      "tags": [],
+      "createdAt": "2025-12-07T20:11:17.421Z",
+      "updatedAt": "2025-12-07T20:11:17.421Z"
+    },
+    {
+      "id": "67e1",
+      "uid": "NRMipIGaF0aCcSvmJKp2iwcuFi63",
+      "authorName": "shivam pathak",
+      "title": "Cucuuc",
+      "imageUrl": "file:///storage/emulated/0/Android/data/com.test/files/Pictures/78d28010-1c7c-4867-85a7-ece81221301a.jpg",
+      "description": "Uvkcjcuf",
+      "tags": [],
+      "createdAt": "2025-12-07T20:18:55.330Z",
+      "updatedAt": "2025-12-07T20:52:29.572Z"
+    },
+    {
+      "id": "1a12",
+      "uid": "jpSu8757QaaBBRm4N17orifLGDY2",
+      "authorName": "rohit sharma",
+      "title": "dewrerer",
+      "imageUrl": "file:///storage/emulated/0/Android/data/com.test/files/Pictures/02c5f070-60d8-4de5-ab82-7adbfa65a697.jpg",
+      "description": "fdfdf",
+      "tags": [
+        "dfdsf"
+      ],
+      "createdAt": "2025-12-08T16:05:31.502Z",
+      "updatedAt": "2025-12-08T16:05:31.502Z"
+    },
+    {
+      "id": "61c0",
+      "uid": "jpSu8757QaaBBRm4N17orifLGDY2",
+      "authorName": "rohit sharma",
+      "title": "dfdsf",
+      "imageUrl": "file:///storage/emulated/0/Android/data/com.test/files/Pictures/537042b1-4738-41b7-ba79-a76fe27cf8a1.jpg",
+      "description": "fdfdsfdsfds",
+      "tags": [
+        "sfdfsdf"
+      ],
+      "createdAt": "2025-12-09T06:49:53.272Z",
+      "updatedAt": "2025-12-09T06:49:53.272Z"
+    }
+  ]
+}

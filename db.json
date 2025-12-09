@@ -1,0 +1,83 @@
+{
+  "users": [
+    {
+      "id": "5f2d",
+      "name": "shivam",
+      "email": "shivam@gmail.com",
+      "password": "123456",
+      "profileImage": "file:///data/user/0/com.test/cache/rn_image_picker_lib_temp_0d22df12-32ac-4033-94a4-ed1a4310956b.jpg"
+    },
+    {
+      "id": "2685",
+      "name": "abc",
+      "email": "abc@gmail.com",
+      "password": "123456",
+      "profileImage": null
+    },
+    {
+      "id": "8dd2",
+      "name": "dfdf",
+      "email": "123@gmail.com",
+      "password": "shivam@03",
+      "profileImage": "file:///data/user/0/com.test/cache/rn_image_picker_lib_temp_d9f00ccd-56c4-4316-8a5e-f2fed43977f7.jpg"
+    }
+  ],
+  "favorites": [
+    {
+      "id": "99b4",
+      "userId": "2685",
+      "recipeId": "2995",
+      "source": "user",
+      "recipe": {
+        "id": "2995",
+        "title": "sdf",
+        "ingredients": [
+          "sdfdf"
+        ],
+        "instructions": [
+          "sfdf"
+        ],
+        "cuisine": "Continental",
+        "difficulty": "Easy",
+        "timeRequired": 30,
+        "day": "Friday",
+        "image": "file:///data/user/0/com.test/cache/rn_image_picker_lib_temp_d20a3b24-3e64-43f8-b468-17f78699cf57.jpg",
+        "userId": "2685"
+      }
+    }
+  ],
+  "userRecipes": [
+    {
+      "id": "2d09",
+      "title": "xxc",
+      "ingredients": [
+        "xzcz"
+      ],
+      "instructions": [
+        "zxcz"
+      ],
+      "cuisine": "Chinese",
+      "difficulty": "Easy",
+      "timeRequired": 30,
+      "day": "Monday",
+      "image": "file:///data/user/0/com.test/cache/rn_image_picker_lib_temp_2ee0ca1e-150a-4891-a3e7-a229db33243c.jpg",
+      "userId": "5f2d"
+    },
+    {
+      "id": "2995",
+      "title": "sdf",
+      "ingredients": [
+        "sdfdf"
+      ],
+      "instructions": [
+        "sfdf"
+      ],
+      "cuisine": "Continental",
+      "difficulty": "Easy",
+      "timeRequired": 30,
+      "day": "Friday",
+      "image": "file:///data/user/0/com.test/cache/rn_image_picker_lib_temp_d20a3b24-3e64-43f8-b468-17f78699cf57.jpg",
+      "userId": "2685"
+    }
+  ]
+}
